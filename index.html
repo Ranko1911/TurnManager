@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horarios Bar</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Generador de Horarios</h1>
+
+<div id="formulario">
+    <label>Fecha de inicio: <input type="date" id="fechaInicio"></label><br>
+    <label>Hora de apertura: <input type="time" id="apertura" value="10:00"></label><br>
+    <label>Hora de cierre: <input type="time" id="cierre" value="23:59"></label><br>
+    <label>Número de turnos por día: <input type="number" id="numTurnos" value="2" min="1"></label><br>
+    <label>Trabajadores (separados por comas): <input type="text" id="trabajadores" value="ANCOR,PACO,LIS,ADONAI,EVARISTO"></label><br>
+    <label>Trabajadores que trabajaron el fin de semana anterior (separados por comas): <input type="text" id="trabajadoresFinSemana" placeholder="Opcional"></label><br>
+    <button id="generar">Generar Horarios</button>
+</div>
+
+<table id="tabla-horarios">
+    <thead id="thead"></thead>
+    <tbody id="tbody"></tbody>
+</table>
+
+<button id="btnDescargar" style="display:none;">Descargar Excel</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
